@@ -1,11 +1,46 @@
 cff-version: 1.2.0
+message: "If you use this software, please cite both the manuscript and this repository."
 title: "Ozbilen Formula: Dataset and Analysis Code"
-message: "If you use this dataset or analysis code, please cite this repository."
+abstract: >-
+  Reproducible dataset generation, analysis, figure, and sensitivity-analysis
+  code for the Özbilen Formula — a physiology-based intravenous iron dosing
+  formula incorporating body size, sex, and menstrual blood loss.
+version: "1.1.0"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.21924412"
+url: "https://github.com/DrOzbilen/ozbilen-formula"
+repository-code: "https://github.com/DrOzbilen/ozbilen-formula"
 type: software
+license: MIT
 authors:
-  - family-names: "Özbilen"
-    given-names: "Muhammet"
-date-released: 2026-08-12
-version: "1.0.0"
-repository-code: "https://github.com/YOUR-USERNAME/ozbilen-formula"
-license: "MIT"
+  - family-names: Özbilen
+    given-names: Muhammet
+    orcid: "https://orcid.org/0000-0001-6052-7486"
+    affiliation: >-
+      Iron Deficiency Clinic, Department of Internal Medicine,
+      Faculty of Medicine, Ordu University, Ordu, Türkiye
+    email: muhammetozbilen@odu.edu.tr
+keywords:
+  - iron deficiency
+  - intravenous iron
+  - dosing formula
+  - clinical decision support
+  - menstrual blood loss
+  - PBAC
+  - in silico
+  - reproducible research
+preferred-citation:
+  type: article
+  title: >-
+    Individualised Intravenous Iron Dosing Based on Body Size, Sex,
+    And Menstrual Blood Loss: Development And In Silico Evaluation
+  authors:
+    - family-names: Özbilen
+      given-names: Muhammet
+      orcid: "https://orcid.org/0000-0001-6052-7486"
+  year: 2026
+  journal: "Submitted"
+  notes: >-
+    Submitted to the Journal of Evaluation in Clinical Practice.
+    Please check the repository README for the published citation
+    once accepted.
